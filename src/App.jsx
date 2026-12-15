@@ -333,7 +333,8 @@ export function App() {
         <section id="accueil" className="hero-section">
           <div className="hero-copy">
             <p className="eyebrow">HITO DESIGN</p>
-            <h1>Des lieux désirables, exploitables et durables.</h1>
+            <h1 className="hero-h1">Architecte d’intérieur et designer à Bordeaux, Toulouse et dans le Gers</h1>
+            <p className="hero-title">Des lieux désirables, exploitables et durables.</p>
             <p className="hero-services">
               Design global <span>·</span> Architecture intérieure <span>·</span> AMO <span>·</span> Formation
             </p>

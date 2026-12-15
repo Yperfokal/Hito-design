@@ -83,7 +83,19 @@ h3 {
   line-height: 1.05;
 }
 
-h1 {
+h1.seo-h1 {
+  max-width: 760px;
+  margin: 0 0 18px;
+  font-family: inherit;
+  font-size: clamp(1.15rem, 2vw, 1.45rem);
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.display {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 500;
+  line-height: 1.05;
   max-width: 850px;
   margin: 0 0 24px;
   font-size: clamp(3rem, 8vw, 6.7rem);
